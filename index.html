@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moncrieff Security Solutions | Burntisland, Fife</title>
+<meta name="description" content="Family-run, SSAIB-approved security installers based in Burntisland. Intruder alarms, CCTV, fire and smoke alarms, access control and gate automation across Fife, Edinburgh, Perth and Grangemouth. 24-hour emergency line.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Moncrieff Security Solutions Ltd","alternateName":"MSS Ltd","url":"https://www.mss-alarms.com","telephone":"+441592870499","email":"admin@mss-alarms.com",
+"address":{"@type":"PostalAddress","streetAddress":"1 Kirkton Drive","addressLocality":"Burntisland","addressRegion":"Fife","postalCode":"KY3 0DD","addressCountry":"GB"},
+"areaServed":["Burntisland","Kinghorn","Aberdour","Kirkcaldy","Dunfermline","Dalgety Bay","Inverkeithing","Glenrothes","Fife","Edinburgh","Perth","Grangemouth"],
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"13:00"}],
+"sameAs":["https://www.facebook.com/mssalarms"]}
+</script>
+<style>
+/* VOICE: a trusted local tradesman: plain-spoken, calm, sure of the job. Not a corporate security giant.
+   IDEA: the bell box on the wall of a Fife house, keeping watch across the Forth at night.
+   PICTURE: a night scene: Burntisland terrace with lit bell box and camera, the Forth and Arthur's Seat beyond, a scan arc from the eye mark.
+   COLOUR and TYPE: their own deep purple (from the logo) as the field, white, silver; signal red only for the 24-hour line. Jost (Futura-like, close to their current site).
+   LAYOUT: sticky compact header that never overflows a phone; hero stacks to title, picture, buttons under 760px; bands run edge to edge. */
+:root{color-scheme:light dark;
+--plum:#3d2b63;--plum-d:#251a3d;--lilac:#b7a6e6;--silver:#d9d6e0;--red:#e0313a;
+--bg:light-dark(#ffffff,#15101f);--soft:light-dark(#f4f1fa,#1e1730);--ink:light-dark(#1b1426,#efeaf7);--mute:light-dark(#5b536a,#b4abc6);--line:light-dark(#e4def0,#2f2545);--card:light-dark(#fff,#1b1429)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,"Futura","Century Gothic","Avenir Next",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .5em;font-weight:700}
+h2{font-size:clamp(30px,4.2vw,46px)}h3{font-size:21px;line-height:1.25}
+p{margin:0 0 1em;max-width:66ch}a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font-family:inherit;font-weight:600;font-size:16px;line-height:1;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--lilac);outline-offset:3px}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<style>
+.top{position:sticky;top:0;z-index:50;background:var(--plum-d);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;gap:16px;height:68px;padding:0 max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:1 1 auto;overflow:hidden}
+.brand svg{width:46px;height:28px;flex:none}
+.brand b{display:block;font-size:19px;letter-spacing:.01em;line-height:1.05;white-space:nowrap}
+.brand small{display:block;font-size:12.5px;color:var(--silver);opacity:.85;white-space:nowrap}
+.nav{display:flex;gap:4px;align-items:center}
+.nav a{color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:16px;white-space:nowrap}
+.nav a:hover{background:rgba(255,255,255,.08)}
+.top .call{background:var(--red);color:#fff;min-height:44px;padding:0 18px;font-size:15px}
+.burger{display:none;width:44px;height:44px;border:0;border-radius:10px;background:rgba(255,255,255,.08);color:#fff;cursor:pointer;flex:none}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:#fff;margin:auto;position:relative;transition:transform .2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}.burger span::before{top:-6px}.burger span::after{top:6px}
+.top.open .burger span{background:transparent}.top.open .burger span::before{transform:translateY(6px) rotate(45deg)}.top.open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:1100px){
+ .nav{position:fixed;inset:68px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--plum-d);padding:8px max(5vw,16px) 20px;border-top:1px solid rgba(255,255,255,.1);transform:translateY(-8px);opacity:0;visibility:hidden;transition:.2s;max-height:calc(100dvh - 68px);overflow-y:auto}
+ .top.open .nav{transform:none;opacity:1;visibility:visible}
+ .nav a{padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-size:18px}
+ .nav .call{margin-top:14px;border:0}
+ .burger{display:block}
+ .hdr-call{display:inline-flex}
+}
+.hdr-call{display:none;width:44px;height:44px;border-radius:10px;background:var(--red);color:#fff;align-items:center;justify-content:center;flex:none}
+.hdr-call svg{width:20px;height:20px}
+@media(max-width:380px){.brand small{font-size:11.5px}.brand b{font-size:17px}.brand svg{width:38px}}
+</style>
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#home" aria-label="Moncrieff Security Solutions, home">
+   <svg viewBox="0 0 92 56" aria-hidden="true"><defs><linearGradient id="lid" x1="0" x2="1"><stop offset="0" stop-color="#8d7bc4"/><stop offset=".5" stop-color="#f4f2f8"/><stop offset="1" stop-color="#8d7bc4"/></linearGradient><radialGradient id="iris"><stop offset="0" stop-color="#cfc3f5"/><stop offset=".55" stop-color="#6c58a8"/><stop offset="1" stop-color="#2a1d45"/></radialGradient></defs><path d="M2 28C18 6 74 6 90 28 74 50 18 50 2 28Z" fill="url(#lid)"/><path d="M12 28C25 13 67 13 80 28 67 43 25 43 12 28Z" fill="#251a3d"/><circle cx="46" cy="28" r="13" fill="url(#iris)" stroke="#e9e6f0" stroke-width="2.5"/><circle cx="46" cy="28" r="5" fill="#120c20"/><circle cx="42" cy="24" r="2.2" fill="#fff"/></svg>
+   <span><b>Moncrieff</b><small>Security Solutions Ltd</small></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+   <a href="#services">Services</a>
+   <a href="#hkc">HKC SecureHub</a>
+   <a href="#fire">Fire alarms</a>
+   <a href="#areas">Areas</a>
+   <a href="#about">About</a>
+   <a href="#contact">Get a quote</a>
+   <a class="btn call" href="tel:07740419600">24hr: 07740 419600</a>
+  </nav>
+  <a class="hdr-call" href="tel:07740419600" aria-label="Call the 24-hour line, 07740 419600"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+ </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<style>
+.hero{background:var(--plum);color:#fff;padding:clamp(36px,6vw,80px) max(5vw,18px) 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.hero .pic{display:flex;align-items:flex-end;margin-right:calc(-1 * max(5vw,18px));border-radius:24px 0 0 0;overflow:hidden}
+.hero .copy{padding-bottom:clamp(36px,6vw,80px)}
+.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:800;letter-spacing:-.01em}
+.hero .lead{color:#ddd5f0}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.ticks{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15.5px;color:#e6e0f5}
+.ticks li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lilac);margin-right:8px;vertical-align:2px}
+.scene{width:100%;height:100%;min-height:420px;display:block}
+.sweep{transform-origin:448px 214px;animation:sweep 6s ease-in-out infinite alternate}
+@keyframes sweep{from{transform:rotate(-14deg)}to{transform:rotate(10deg)}}
+.blink{animation:blink 2.4s steps(1) infinite}@keyframes blink{50%{opacity:.25}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .copy{padding-bottom:0}.hero .pic{order:3;margin:0 calc(-1 * max(5vw,18px));border-radius:0}.scene{height:auto;min-height:0;aspect-ratio:4/3}.hero .cta .btn{flex:1 1 200px}}
+</style>
+<section class="hero" id="home">
+ <div class="wrap">
+  <div class="copy">
+   <h1>Alarms, CCTV and fire safety, fitted and looked after from Burntisland</h1>
+   <p class="lead">A local, family-run firm with over 20 years in the trade. Scott and the MSS team design, install and service security systems for homes and businesses across Fife, Edinburgh, Perth and Grangemouth.</p>
+   <div class="cta">
+    <a class="btn red" href="tel:07740419600">24hr emergency: 07740 419600</a>
+    <a class="btn ghost" href="#contact">Get a free quote</a>
+   </div>
+   <ul class="ticks">
+    <li>SSAIB approved</li><li>HKC SecureHub installer</li><li>AICO smoke and heat alarms</li>
+   </ul>
+  </div>
+  <div class="pic" aria-hidden="true">
+   <svg class="scene" viewBox="0 0 640 480" preserveAspectRatio="xMaxYMax slice">
+    <defs>
+     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1d45"/><stop offset="1" stop-color="#5a4690"/></linearGradient>
+     <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3a7a"/><stop offset="1" stop-color="#2a1d45"/></linearGradient>
+     <linearGradient id="wall" x1="0" x2="1"><stop offset="0" stop-color="#e9e3f3"/><stop offset="1" stop-color="#c9c0dc"/></linearGradient>
+     <radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+     <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#cfc3f5" stop-opacity=".45"/><stop offset="1" stop-color="#cfc3f5" stop-opacity="0"/></linearGradient>
+    </defs>
+    <rect width="640" height="480" fill="url(#sky)"/>
+    <g fill="#fff" opacity=".7"><circle cx="60" cy="50" r="1.4"/><circle cx="140" cy="90" r="1"/><circle cx="230" cy="40" r="1.6"/><circle cx="330" cy="76" r="1"/><circle cx="520" cy="36" r="1.3"/><circle cx="600" cy="96" r="1"/><circle cx="410" cy="30" r="1"/></g>
+    <circle cx="540" cy="80" r="26" fill="#efe9ff" opacity=".9"/><circle cx="551" cy="73" r="24" fill="url(#sky)"/>
+    <!-- Edinburgh across the Forth: Arthur's Seat and skyline -->
+    <path d="M0 236 L70 232 L110 214 L150 206 L178 188 L196 196 L214 184 L240 210 L300 222 L340 218 L352 204 L358 218 L400 224 L640 230 L640 262 L0 262Z" fill="#3a2b62"/>
+    <g fill="#ffd27a" opacity=".55"><rect x="300" y="226" width="2" height="2"/><rect x="320" y="228" width="2" height="2"/><rect x="346" y="222" width="2" height="2"/><rect x="380" y="228" width="2" height="2"/><rect x="90" y="236" width="2" height="2"/><rect x="430" y="232" width="2" height="2"/></g>
+    <rect y="252" width="640" height="228" fill="url(#sea)"/>
+    <g stroke="#cfc3f5" stroke-opacity=".25" stroke-width="2"><path d="M40 280h90M210 296h120M420 286h150M90 320h80"/></g>
+    <!-- terrace house -->
+    <path d="M300 214 L470 144 L640 214 L640 480 L300 480Z" fill="url(#wall)"/>
+    <path d="M286 220 L470 136 L654 220" fill="none" stroke="#2a1d45" stroke-width="14" stroke-linejoin="round"/>
+    <rect x="596" y="150" width="22" height="40" fill="#2a1d45"/>
+    <rect x="300" y="214" width="340" height="12" fill="#000" opacity=".08"/>
+    <!-- windows -->
+    <g><rect x="340" y="300" width="70" height="86" rx="3" fill="#2a1d45"/><rect x="345" y="305" width="60" height="76" fill="#ffcf6e" opacity=".85"/><path d="M375 305v76M345 343h60" stroke="#2a1d45" stroke-width="4"/></g>
+    <g><rect x="540" y="300" width="70" height="86" rx="3" fill="#2a1d45"/><rect x="545" y="305" width="60" height="76" fill="#4a3a7a"/><path d="M575 305v76M545 343h60" stroke="#2a1d45" stroke-width="4"/></g>
+    <rect x="448" y="330" width="60" height="150" rx="3" fill="#3d2b63"/><circle cx="496" cy="408" r="3" fill="#d9d6e0"/>
+    <circle cx="478" cy="318" r="40" fill="url(#glow)"/><rect x="472" y="304" width="12" height="16" rx="3" fill="#fff1cf"/>
+    <!-- bell box -->
+    <g transform="translate(418 176)"><rect x="0" y="0" width="60" height="78" rx="8" fill="#3d2b63"/><rect x="5" y="5" width="50" height="68" rx="6" fill="#fff"/>
+     <path d="M12 30c7-10 29-10 36 0-7 10-29 10-36 0z" fill="#3d2b63"/><circle cx="30" cy="30" r="6" fill="#b7a6e6"/><circle cx="30" cy="30" r="2.5" fill="#251a3d"/>
+     <rect x="14" y="52" width="32" height="5" rx="2" fill="#d9d6e0"/><circle class="blink" cx="30" cy="12" r="3.5" fill="#e0313a"/></g>
+    <!-- scan beam from camera -->
+    <g class="sweep"><path d="M448 214 L250 330 L300 400Z" fill="url(#beam)"/></g>
+    <!-- camera -->
+    <g transform="translate(560 236)"><rect x="-6" y="-4" width="12" height="20" fill="#bdb5cf"/><rect x="-50" y="10" width="62" height="26" rx="12" fill="#f6f4fa"/><circle cx="-42" cy="23" r="8" fill="#251a3d"/><circle cx="-44" cy="21" r="2" fill="#b7a6e6"/></g>
+    <!-- wall and garden -->
+    <rect x="0" y="420" width="300" height="60" fill="#251a3d"/><path d="M0 420h300" stroke="#4a3a7a" stroke-width="6"/>
+    <g fill="#2f2350"><circle cx="40" cy="414" r="26"/><circle cx="84" cy="420" r="20"/><circle cx="250" cy="412" r="28"/></g>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<!-- ========== TRUST STRIP ========== -->
+<style>
+.trust{background:var(--plum-d);color:#fff;padding:22px max(5vw,18px)}
+.trust ul{list-style:none;margin:0 auto;padding:0;max-width:1200px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.trust li{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.3;color:#e6e0f5}
+.trust b{display:block;color:#fff;font-size:16.5px}
+.trust .ico{flex:none;width:40px;height:40px;border-radius:10px;background:rgba(183,166,230,.16);display:grid;place-items:center}
+.trust svg{width:22px;height:22px;stroke:var(--lilac);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.trust ul{grid-template-columns:1fr}}
+</style>
+<section class="trust" aria-label="Why MSS">
+ <ul>
+  <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><span><b>SSAIB approved</b>Independently inspected every year</span></li>
+  <li><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>24-hour emergency line</b>Answered all year round</span></li>
+  <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span><b>Family run, local</b>Based in Burntisland, Fife</span></li>
+  <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><span><b>Own engineers</b>Plus in-house electrician and joiner</span></li>
+ </ul>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<style>
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 22px 20px;display:flex;flex-direction:column}
+.svc .i{width:48px;height:48px;border-radius:12px;background:var(--plum);display:grid;place-items:center;margin-bottom:16px}
+.svc .i svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc p{color:var(--mute);font-size:16px;margin-bottom:12px}
+.svc .tag{margin-top:auto;font-size:14px;font-weight:600;color:var(--plum)}
+:root[data-theme=dark] .svc .tag{color:var(--lilac)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .svc .tag{color:var(--lilac)}}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="services">
+ <div class="wrap">
+  <h2>What we fit, service and repair</h2>
+  <p class="lead">Every system is designed around the building and the people in it, then installed by our own engineers. No-obligation quotes, home or business.</p>
+  <div class="grid" id="svcGrid"></div>
+ </div>
+</section>
+
+<!-- ========== HKC SECUREHUB ========== -->
+<style>
+.hkc{background:var(--soft)}
+.hkc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.kit{background:var(--plum-d);border-radius:22px;padding:clamp(22px,3vw,34px);color:#fff}
+.kit svg{width:100%;height:auto;display:block}
+.feat{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.feat li{padding-left:34px;position:relative}
+.feat li::before{content:"";position:absolute;left:0;top:4px;width:22px;height:22px;border-radius:50%;background:var(--plum) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
+.feat b{display:block}
+.feat span{color:var(--mute);font-size:16px}
+.pill{display:inline-block;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--plum);color:#fff;margin-bottom:14px}
+@media(max-width:860px){.hkc .wrap{grid-template-columns:1fr}.kit{order:2}}
+</style>
+<section class="band hkc" id="hkc">
+ <div class="wrap">
+  <div>
+   <span class="pill">Now installing</span>
+   <h2>HKC SecureHub, fitted by a team that trialled it first</h2>
+   <p class="lead">We were part of HKC's beta trials for SecureHub, their new Grade 2 wireless intruder alarm. The team has had hands-on training with the panel and pre-configures each hub for the client before we arrive.</p>
+   <ul class="feat">
+    <li><b>Control it from your phone</b><span>Set and unset from the app, and get alerts showing who set or unset the alarm and when. Handy for knowing the kids got home from school.</span></li>
+    <li><b>Stays connected</b><span>Built-in 4G, Wi-Fi and Ethernet, so the system keeps reporting if one connection drops.</span></li>
+    <li><b>Wireless, tidy installs</b><span>Two-way wireless sensors mean fewer cables and less disruption to your décor.</span></li>
+    <li><b>We can check it remotely</b><span>With your permission we can dial in and look at a fault before we travel, which often saves a call-out.</span></li>
+   </ul>
+  </div>
+  <div class="kit" aria-hidden="true">
+   <svg viewBox="0 0 420 300">
+    <defs><linearGradient id="pan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d9d6e0"/></linearGradient></defs>
+    <rect x="30" y="40" width="170" height="220" rx="22" fill="url(#pan)"/><rect x="48" y="62" width="134" height="88" rx="10" fill="#251a3d"/>
+    <text x="115" y="100" text-anchor="middle" fill="#b7a6e6" font-family="Jost,sans-serif" font-size="15" font-weight="600">System set</text>
+    <text x="115" y="124" text-anchor="middle" fill="#fff" font-family="Jost,sans-serif" font-size="12" opacity=".7">All zones secure</text>
+    <g fill="#3d2b63">
+     <circle cx="78" cy="178" r="11"/><circle cx="115" cy="178" r="11"/><circle cx="152" cy="178" r="11"/>
+     <circle cx="78" cy="214" r="11"/><circle cx="115" cy="214" r="11"/><circle cx="152" cy="214" r="11"/></g>
+    <circle cx="115" cy="244" r="5" fill="#3ad07a"/>
+    <rect x="250" y="20" width="132" height="250" rx="24" fill="#3d2b63"/><rect x="258" y="34" width="116" height="222" rx="16" fill="#f6f4fa"/>
+    <text x="316" y="66" text-anchor="middle" fill="#3d2b63" font-family="Jost,sans-serif" font-size="13" font-weight="700">Home</text>
+    <circle cx="316" cy="118" r="34" fill="#3d2b63"/><path d="M302 118l10 10 18-20" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="272" y="170" width="88" height="22" rx="11" fill="#e0313a"/><text x="316" y="185" text-anchor="middle" fill="#fff" font-family="Jost,sans-serif" font-size="11" font-weight="600">Unset</text>
+    <rect x="272" y="202" width="88" height="8" rx="4" fill="#d9d6e0"/><rect x="272" y="218" width="64" height="8" rx="4" fill="#d9d6e0"/>
+    <g stroke="#b7a6e6" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"><path d="M210 140q16-16 32 0"/><path d="M204 128q22-26 44 0"/></g>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<!-- ========== FIRE / SCOTTISH LAW ========== -->
+<style>
+.fire{background:var(--plum);color:#fff}
+.fire .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.fire .lead{color:#ddd5f0}
+.req{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.req li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;background:rgba(255,255,255,.07);border-radius:14px;padding:14px 16px}
+.req .n{width:52px;height:52px;border-radius:12px;background:#fff;color:var(--plum);display:grid;place-items:center}
+.req .n svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.req b{display:block;font-size:17.5px}
+.req span{color:#ddd5f0;font-size:15.5px}
+.note{font-size:15px;color:#cfc6e6;margin-top:18px}
+@media(max-width:860px){.fire .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band fire" id="fire">
+ <div class="wrap">
+  <div>
+   <h2>Fire and smoke alarms that meet Scotland's interlinked rules</h2>
+   <p class="lead">Since February 2022 every home in Scotland must have interlinked fire alarms: when one goes off, they all go off, so you hear it wherever you are. It is the property owner's responsibility, and insurers may ask about it.</p>
+   <p>We only fit AICO smoke and heat alarms. They can be wireless or hardwired depending on your home, and if we already look after your intruder alarm we can link them to it as well.</p>
+   <div class="cta" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px">
+    <a class="btn red" href="#contact" data-svc="Fire and smoke alarms">Book a fire alarm check</a>
+   </div>
+  </div>
+  <div>
+   <ul class="req">
+    <li><span class="n"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/></svg></span><span><b>Living room</b><span>One smoke alarm in the room you use most</span></span></li>
+    <li><span class="n"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/></svg></span><span><b>Every hallway and landing</b><span>One smoke alarm on each</span></span></li>
+    <li><span class="n"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 1-5 2-8z"/></svg></span><span><b>Kitchen</b><span>One heat alarm</span></span></li>
+    <li><span class="n"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 9h6M9 13h6"/></svg></span><span><b>Boiler, fire or flue</b><span>A carbon monoxide detector in that room</span></span></li>
+   </ul>
+   <p class="note">Smoke and heat alarms are ceiling mounted and interlinked. The CO detector doesn't have to be linked, but we can link it, and sometimes recommend it.</p>
+  </div>
+ </div>
+</section>
+
+<!-- ========== SERVICING ========== -->
+<style>
+.svcg .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.story{border-left:4px solid var(--red);background:var(--soft);border-radius:0 16px 16px 0;padding:22px 24px}
+.story p{margin:0}
+.story small{display:block;margin-top:10px;color:var(--mute);font-size:14px}
+.chk{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.chk li{display:flex;gap:10px;align-items:flex-start}
+.chk li::before{content:"✓";font-weight:700;color:var(--red);flex:none}
+@media(max-width:860px){.svcg .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band svcg" id="servicing">
+ <div class="wrap">
+  <div>
+   <h2>Why we recommend an annual alarm service</h2>
+   <p class="lead">An alarm that hasn't been looked at in years can become a hazard of its own. A yearly service catches worn batteries, faulty detectors and loose connections before they cause trouble.</p>
+   <ul class="chk">
+    <li>Batteries, detectors, sirens and panel tested</li>
+    <li>Remote access checked so we can help from the office</li>
+    <li>Takeovers of systems fitted by other companies</li>
+    <li>Electrical inspection reports (EICR) for your home, by our in-house electrician</li>
+   </ul>
+  </div>
+  <div class="story">
+   <p><b>From a real call-out:</b> a customer's alarm wouldn't stop sounding. When we arrived, the battery had burnt out and was still smoking. It was giving off enough heat that it could well have started an electrical fire. The system hadn't been serviced in over ten years since it was fitted (not by us).</p>
+   <small>How long since your alarm was last serviced?</small>
+   <a class="btn red" style="margin-top:16px" href="#contact" data-svc="Alarm servicing">Book a service</a>
+  </div>
+ </div>
+</section>
+
+<!-- ========== POWER CUT GUIDE ========== -->
+<style>
+.pc{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.step h3{display:flex;gap:10px;align-items:center}
+.step h3 svg{width:28px;height:28px;flex:none;stroke:var(--red);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.step p{color:var(--mute);font-size:16px;margin:0}
+.step code{font-family:inherit;font-weight:600;color:var(--ink)}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band pc" id="power-cut">
+ <div class="wrap">
+  <h2>Storm on the way? What to do in a power cut</h2>
+  <p class="lead">Fife gets its share of storms. If the mains goes off, here is what to expect from your system and what to do.</p>
+  <div class="steps">
+   <div class="step"><h3><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5M12 16h.01"/></svg>Intruder alarm</h3><p>It may show a <code>Mains Fault</code> (no mains electricity) or a <code>Comms/LAN Link Fault</code> (Wi-Fi lost) and start beeping. Enter your user code or tag to quiet it for a while. It stops once power returns.</p></div>
+   <div class="step"><h3><svg viewBox="0 0 24 24"><path d="M4 21V8l4-3v16M20 21V8l-4-3v16M8 10h8M8 15h8"/></svg>Electric gates</h3><p>Leave gates in the open position before the storm, in case you can't open them by hand during the outage.</p></div>
+   <div class="step"><h3><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Access control</h3><p>Lock all external doors manually. Above all, stay safe, and if something's wrong call our 24-hour line on <a href="tel:07740419600"><b>07740 419600</b></a>.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- ========== AREAS ========== -->
+<style>
+.areas .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-size:16px;font-weight:500}
+.chips li.home{background:var(--plum);color:#fff;border-color:var(--plum)}
+.map{width:100%;height:auto;display:block;border-radius:20px;background:var(--plum-d)}
+.map text{font-family:Jost,sans-serif}
+@media(max-width:860px){.areas .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band areas" id="areas">
+ <div class="wrap">
+  <div>
+   <h2>Covering Fife, Edinburgh, Perth and Grangemouth</h2>
+   <p class="lead">Based in Burntisland, our engineers cover both sides of the Forth. Emergency call-outs are handled by the team on our 24-hour line.</p>
+   <ul class="chips">
+    <li class="home">Burntisland</li><li>Kinghorn</li><li>Aberdour</li><li>Kirkcaldy</li><li>Dunfermline</li><li>Dalgety Bay</li><li>Inverkeithing</li><li>Glenrothes</li><li>Edinburgh</li><li>Perth</li><li>Grangemouth</li>
+   </ul>
+  </div>
+  <svg class="map" viewBox="0 0 480 340" role="img" aria-label="Map showing Burntisland on the Fife coast, with Perth to the north, Edinburgh across the Forth and Grangemouth to the west">
+   <rect width="480" height="340" fill="#251a3d"/>
+   <path d="M0 0H480V210C430 214 400 196 360 206 320 216 290 200 250 212 210 224 170 214 130 228 90 242 50 236 0 246Z" fill="#3d2b63"/>
+   <path d="M0 286C60 272 110 270 160 262 220 252 270 258 320 248 380 236 430 244 480 236V340H0Z" fill="#3d2b63"/>
+   <path d="M0 246C50 236 90 242 130 228 170 214 210 224 250 212 290 200 320 216 360 206 400 196 430 214 480 210V236C430 244 380 236 320 248 270 258 220 252 160 262 110 270 60 272 0 286Z" fill="#4a3a7a" opacity=".55"/>
+   <text x="300" y="232" fill="#b7a6e6" font-size="13" font-style="italic" opacity=".8">Firth of Forth</text>
+   <g fill="#d9d6e0" font-size="14">
+    <circle cx="225" cy="70" r="5"/><text x="235" y="75">Perth</text>
+    <circle cx="300" cy="120" r="5"/><text x="310" y="125">Glenrothes</text>
+    <circle cx="335" cy="168" r="5"/><text x="345" y="173">Kirkcaldy</text>
+    <circle cx="150" cy="178" r="5"/><text x="70" y="172">Dunfermline</text>
+    <circle cx="60" cy="268" r="5"/><text x="20" y="296">Grangemouth</text>
+    <circle cx="290" cy="290" r="5"/><text x="300" y="295">Edinburgh</text>
+   </g>
+   <g stroke="#b7a6e6" stroke-dasharray="4 5" stroke-width="1.5" opacity=".6"><path d="M285 200L225 70M285 200L300 120M285 200L335 168M285 200L150 178M285 200L60 268M285 200L290 290"/></g>
+   <circle cx="285" cy="200" r="26" fill="#e0313a" opacity=".2"/><circle cx="285" cy="200" r="9" fill="#e0313a" stroke="#fff" stroke-width="3"/>
+   <text x="232" y="194" fill="#fff" font-size="15" font-weight="700" text-anchor="end">Burntisland</text>
+  </svg>
+ </div>
+</section>
+
+<!-- ========== REVIEWS ========== -->
+<style>
+.rev{background:var(--soft)}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.quotes figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.quotes blockquote{margin:0 0 16px;font-size:18px;line-height:1.5}
+.quotes figcaption{margin-top:auto;font-size:15px;color:var(--mute)}
+.quotes figcaption b{color:var(--ink)}
+@media(max-width:860px){.quotes{grid-template-columns:1fr}}
+</style>
+<section class="band rev" id="reviews">
+ <div class="wrap">
+  <h2>What customers say</h2>
+  <p class="lead">Recommendations left on our Facebook page.</p>
+  <div class="quotes">
+   <figure><blockquote>“I had 2 smoke detectors, a heat detector and CO2 detector installed as per new government guidelines. Excellent customer service, brilliant tidy tradesman and prompt billing. Could not ask for better.”</blockquote><figcaption><b>Valerie S. N.</b> · Facebook</figcaption></figure>
+   <figure><blockquote>“Expert advice, great installation and overall service. Cannot recommend highly enough.”</blockquote><figcaption><b>Danny J.</b> · Facebook</figcaption></figure>
+   <figure><blockquote>“Fantastic service, great people... a must for all your security needs!”</blockquote><figcaption><b>Lisa J.</b> · Facebook</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.facts div{border:1px solid var(--line);border-radius:16px;padding:20px}
+.facts b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1.05;color:var(--plum);font-weight:800}
+:root[data-theme=dark] .facts b{color:var(--lilac)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .facts b{color:var(--lilac)}}
+.facts span{font-size:15px;color:var(--mute)}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about">
+ <div class="wrap">
+  <div>
+   <h2>A family business, keeping an eye on your security 24/7</h2>
+   <p class="lead">Scott grew up in the security trade and was named apprentice of the year early in his career. Today he leads the MSS family from Burntisland, with a growing team of alarm and CCTV engineers, an electrician and a joiner.</p>
+   <p>That means one call covers it: the alarm, the cameras, the wiring behind them and, after a storm, the fence or shed repair too. We're proud of our town and our customers, and we answer the emergency phone over Christmas and New Year as well.</p>
+  </div>
+  <div class="facts">
+   <div><b>20+</b><span>years' experience in the industry</span></div>
+   <div><b>24/7</b><span>emergency mobile, all year round</span></div>
+   <div><b>SSAIB</b><span>approved, with an annual inspection audit</span></div>
+   <div><b>2014</b><span>Moncrieff Security Solutions Ltd incorporated</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<style>
+.contact{background:var(--plum-d);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px)}
+.contact .lead{color:#ddd5f0}
+.cinfo{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px}
+.cinfo li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;font-size:16.5px}
+.cinfo span{color:#b7a6e6}
+.cinfo a{color:#fff;text-decoration-color:rgba(255,255,255,.35)}
+.cinfo .em{color:#ff8f95;font-weight:700}
+form{background:#fff;color:#1b1426;border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+:root[data-theme=dark] form{background:#1e1730;color:#efeaf7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) form{background:#1e1730;color:#efeaf7}}
+form h3{margin:0}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-size:15px;font-weight:600}
+input,select,textarea{font-family:inherit;font-size:16px;line-height:1.4;padding:12px 14px;border-radius:10px;border:1.5px solid #d6cfe6;background:inherit;color:inherit;width:100%;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{display:flex;align-items:center;gap:8px;font-weight:500;border:1.5px solid #d6cfe6;border-radius:999px;padding:8px 14px;cursor:pointer;min-height:44px}
+.seg input{width:auto;min-height:0}
+form .btn{background:var(--red);color:#fff;width:100%}
+.done{display:none;border-radius:12px;padding:14px 16px;background:#eef9f2;color:#145a32;font-size:15.5px}
+:root[data-theme=dark] .done{background:#163322;color:#bfeccd}
+.fine{font-size:13.5px;color:#6d6480;margin:0}
+:root[data-theme=dark] .fine{color:#b4abc6}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){.row{grid-template-columns:1fr}.cinfo li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Get a free, no-obligation quote</h2>
+   <p class="lead">Tell us a little about the property and what you need. We'll come back to you, and we can bring our mobile demo alarm board to show you how a system works before you commit.</p>
+   <ul class="cinfo">
+    <li><span>24hr emergency</span><a class="em" href="tel:07740419600">07740 419600</a></li>
+    <li><span>Office</span><a href="tel:01592870499">01592 870499</a></li>
+    <li><span>Email</span><a href="mailto:admin@mss-alarms.com">admin@mss-alarms.com</a></li>
+    <li><span>Address</span>1 Kirkton Drive, Burntisland, Fife KY3 0DD</li>
+    <li><span>Office hours</span>Mon to Fri 9am to 5pm<br>Sat 9am to 1pm · Sun closed</li>
+   </ul>
+  </div>
+  <form id="quote" novalidate>
+   <h3>Request a quote</h3>
+   <div class="row">
+    <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+   </div>
+   <div class="row">
+    <label>Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+    <label>Town<input id="f-town" name="town" autocomplete="address-level2" placeholder="e.g. Kirkcaldy"></label>
+   </div>
+   <label>What do you need?
+    <select id="f-svc" name="service"></select>
+   </label>
+   <div class="seg" role="radiogroup" aria-label="Property type">
+    <label><input type="radio" name="ptype" value="Home" checked> Home</label>
+    <label><input type="radio" name="ptype" value="Business"> Business</label>
+    <label><input type="radio" name="ptype" value="Landlord"> Landlord</label>
+   </div>
+   <label>Anything else?<textarea id="f-msg" name="message" placeholder="Size of property, existing system, best time to call…"></textarea></label>
+   <button class="btn" type="submit">Send my request</button>
+   <div class="done" id="done" role="status" aria-live="polite"></div>
+   <p class="fine">We only use your details to respond to your enquiry. We never pass them to third parties.</p>
+  </form>
+ </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<style>
+footer{background:#120c20;color:#b4abc6;padding:36px max(5vw,18px) calc(36px + env(safe-area-inset-bottom));font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;display:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(max-width:760px){.fab.show{display:inline-flex}}
+</style>
+<footer>
+ <div class="wrap">
+  <div>© <span id="yr"></span> Moncrieff Security Solutions Ltd · Company no. SC493846 · Burntisland, Fife</div>
+  <nav aria-label="Footer"><a href="#services">Services</a><a href="#power-cut">Power cut guide</a><a href="https://www.facebook.com/mssalarms">Facebook</a><a href="#contact">Contact</a></nav>
+ </div>
+</footer>
+<a class="btn red fab" id="fab" href="tel:07740419600">Call 24hr line</a>
+
+<script>
+{
+const ICON={
+ bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',
+ cam:'<rect x="2" y="7" width="14" height="10" rx="2"/><path d="M16 11l6-3v8l-6-3"/>',
+ fire:'<path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 1-5 2-8z"/>',
+ key:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/>',
+ gate:'<path d="M4 21V8l4-3v16M20 21V8l-4-3v16M8 10h8M8 15h8"/>',
+ wrench:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
+ swap:'<path d="M4 8h13l-3-3M20 16H7l3 3"/>',
+ bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+ phone:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>'
+};
+const SVC=[
+ ['Intruder alarms','bell','Wired and wireless Grade 2 alarm systems for homes and businesses, including HKC SecureHub with app control.','Installed packages from £550'],
+ ['CCTV','cam','Camera systems planned around your entrances and blind spots, viewable from your phone. Finishes chosen to suit the look of your building.','Home and commercial'],
+ ['Fire and smoke alarms','fire','AICO interlinked smoke, heat and carbon monoxide alarms to meet Scottish rules. Wireless or hardwired.','Meets 2022 Scottish law'],
+ ['Access control','key','Fobs, keypads and door entry for offices, workshops and shared buildings, so only the right people get in.','Commercial and residential'],
+ ['Gate automation and barriers','gate','Electric gates and car park barriers installed, linked to your access control and maintained.','Install and repair'],
+ ['Alarm servicing','wrench','Annual maintenance visits that catch failing batteries and faulty parts before they become a problem.','Recommended every year'],
+ ['Upgrades and takeovers','swap','Already have a system from another company? We can take over the servicing or upgrade it to modern, app-connected kit.','Any make assessed'],
+ ['Electrical work and EICRs','bolt','Our in-house electrician carries out electrical inspection reports and general electrical work.','EICR every 2 to 5 years'],
+ ['Remote monitoring','phone','Alerts to the family’s phones when the system is set, unset or triggered, and remote diagnosis by us with your permission.','Peace of mind when away']
+];
+const g=document.getElementById('svcGrid');
+g.innerHTML=SVC.map(s=>`<article class="svc"><div class="i"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[s[1]]}</svg></div><h3>${s[0]}</h3><p>${s[2]}</p><span class="tag">${s[3]}</span></article>`).join('');
+const sel=document.getElementById('f-svc');
+sel.innerHTML=['Not sure yet, please advise'].concat(SVC.map(s=>s[0]),['Joinery (fencing, sheds)']).map(o=>`<option>${o}</option>`).join('');
+
+const top=document.getElementById('top'),bur=document.getElementById('burger'),nav=document.getElementById('nav');
+const setOpen=o=>{top.classList.toggle('open',o);bur.setAttribute('aria-expanded',o);bur.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':''};
+bur.addEventListener('click',()=>setOpen(!top.classList.contains('open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+window.matchMedia('(min-width:1101px)').addEventListener('change',e=>{if(e.matches)setOpen(false)});
+
+document.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.svc}));
+
+const fab=document.getElementById('fab'),hero=document.getElementById('home');
+const io=new IntersectionObserver(es=>{for(const x of es)fab.classList.toggle('show',!x.isIntersecting)});io.observe(hero);
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const f=document.getElementById('quote'),done=document.getElementById('done');
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ const fn=document.getElementById('f-name');const name=fn.value.trim(),phone=f.phone.value.trim();
+ if(!name||!phone){done.style.display='block';done.style.background='#fdecec';done.style.color='#8a1c22';done.textContent='Please add your name and a phone number so we can get back to you.';(name?f.phone:fn).focus();return}
+ const body=`Name: ${name}\nPhone: ${phone}\nEmail: ${f.email.value}\nTown: ${f.town.value}\nProperty: ${f.ptype.value}\nService: ${sel.value}\n\n${f.message.value}`;
+ const href='mailto:admin@mss-alarms.com?subject='+encodeURIComponent('Quote request: '+sel.value)+'&body='+encodeURIComponent(body);
+ done.removeAttribute('style');done.style.display='block';
+ done.textContent='';
+ done.append('Thanks '+name+'. ');
+ const a=document.createElement('a');a.href=href;a.textContent='Open your email to send this to admin@mss-alarms.com';a.style.color='inherit';
+ done.append(a,'. Or call the office on 01592 870499.');
+});
+}
+</script>
+</body>
+</html>
